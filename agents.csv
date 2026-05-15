@@ -1,0 +1,11 @@
+agentId,name,market,region,riskScore,joinedDate
+AG-G01,Klaus Hoffmann,DE,Munich,0.92,2022-03-14
+AG-002,Anna Wójcik,PL,Warsaw,0.108,2021-03-04
+AG-003,Chiara Esposito,IT,Naples,0.031,2022-02-11
+AG-004,Renate Schmidt,DE,Hamburg,0.159,2023-09-10
+AG-005,Monika Schneider,DE,Berlin,0.077,2022-01-24
+AG-006,Wolfgang Hoffmann,DE,Hamburg,0.105,2024-06-13
+AG-007,Karl Weber,DE,Cologne,0.055,2024-01-02
+AG-008,Pierre Bernard,FR,Paris,0.149,2023-07-29
+AG-009,Dieter Wolf,DE,Cologne,0.16,2024-01-22
+AG-010,Sabine Wagner,DE,Frankfurt,0.043,2025-01-15
